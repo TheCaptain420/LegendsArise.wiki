@@ -1,2 +1,3 @@
 
-[Mig...](https://github.com/TheCaptain420/)
+[Mig...](https://github.com/TheCaptain420/)  
+Please like, subscribe and buy my merch.  
